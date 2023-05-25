@@ -1,5 +1,10 @@
 The library has 2 new data types used for generation.
 
+**Tabs**
+
+A data type containing information about the generated tablature.
+
+
 **RequestConfig**
 
 Has the following fields:
